@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Bright Future International School</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      color: #26352e;
+    }
+
+    header {
+      background: #075b42;
+      color: white;
+      padding: 20px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .banner {
+      background: linear-gradient(rgba(0,55,38,.85), rgba(0,55,38,.85)),
+      url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=85") center/cover;
+      color: white;
+      text-align: center;
+      padding: 85px 7%;
+    }
+
+    .banner h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    section {
+      padding: 60px 7%;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .info-card {
+      background: #f1f7f3;
+      padding: 25px;
+      border-radius: 8px;
+      border-bottom: 4px solid #e5bd55;
+    }
+
+    .info-card h3 {
+      color: #075b42;
+      margin-bottom: 10px;
+    }
+
+    .form-section {
+      background: #f8faf8;
+    }
+
+    form {
+      max-width: 650px;
+      margin: 25px auto 0;
+    }
+
+    label {
+      display: block;
+      margin: 14px 0 6px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #cbd5ce;
+      border-radius: 5px;
+      font-size: 15px;
+      font-family: inherit;
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 18px;
+      background: #075b42;
+      color: white;
+      padding: 13px 25px;
+      border: none;
+      border-radius: 5px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #06432f;
+    }
+
+    footer {
+      background: #12372b;
+      color: white;
+      text-align: center;
+      padding: 28px 7%;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .banner h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">BRIGHT FUTURE</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admissions.html">Admissions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <h1>Contact Us</h1>
+    <p>We would love to hear from you.</p>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+        <div class="info-card">
+          <h3>Our Location</h3>
+          <p>Accra, Ghana</p>
+          <p><small>Demonstration address for this school project.</small></p>
+        </div>
+
+        <div class="info-card">
+          <h3>Phone</h3>
+          <p>+233 XX XXX XXXX</p>
+          <p><small>Sample contact number.</small></p>
+        </div>
+
+        <div class="info-card">
+          <h3>Email</h3>
+          <p>info@brightfuture.example</p>
+          <p><small>Sample email address.</small></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-section">
+    <div class="container">
+      <h2 style="text-align:center;color:#075b42;">Send Us a Message</h2>
+      <p style="text-align:center;">Fill in the form below to demonstrate how visitors can contact the school.</p>
+
+      <form onsubmit="event.preventDefault(); alert('Thank you! This is a demonstration form and your message has not been sent.');">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" placeholder="Enter message subject" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" placeholder="Write your message here..." required></textarea>
+
+        <button type="submit">Submit Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Bright Future International School. School project demonstration.</p>
+    <p>Inspiring Minds, Building Brighter Futures.</p>
+  </footer>
+
+</body>
+</html>
