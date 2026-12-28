@@ -1,0 +1,328 @@
+
+/* =================================
+   BRIGHT FUTURE INTERNATIONAL SCHOOL
+   MAIN STYLESHEET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #075b42;
+  --dark: #12372b;
+  --gold: #e5bd55;
+  --light: #f1f7f3;
+  --background: #f8faf8;
+  --text: #26352e;
+  --white: #ffffff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--white);
+}
+
+a {
+  text-decoration: none;
+}
+
+/* HEADER */
+
+header {
+  background: var(--primary);
+  color: var(--white);
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--white);
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 480px;
+  padding: 80px 7%;
+  display: flex;
+  align-items: center;
+  color: var(--white);
+  background:
+    linear-gradient(90deg, rgba(0,45,31,.88), rgba(0,45,31,.35)),
+    url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=85") center/cover;
+}
+
+.hero-content {
+  max-width: 620px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  font-size: 17px;
+  margin-bottom: 28px;
+}
+
+/* PAGE BANNERS */
+
+.banner {
+  background:
+    linear-gradient(rgba(0,55,38,.85), rgba(0,55,38,.85)),
+    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1500&q=85") center/cover;
+  color: var(--white);
+  padding: 85px 7%;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+/* BUTTONS */
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--dark);
+  padding: 13px 24px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #f0cf75;
+}
+
+button {
+  margin-top: 18px;
+  background: var(--primary);
+  color: var(--white);
+  padding: 13px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #06432f;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 60px 7%;
+}
+
+.section-heading,
+.heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2,
+.heading h2 {
+  color: var(--primary);
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.content,
+.container,
+.approach-content {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about {
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+}
+
+/* CARDS */
+
+.cards,
+.programs,
+.steps,
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card,
+.step,
+.info-card {
+  background: var(--light);
+  padding: 28px 22px;
+  border-radius: 8px;
+  border-bottom: 4px solid var(--gold);
+}
+
+.card h3,
+.step h3,
+.info-card h3 {
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+/* BACKGROUND SECTIONS */
+
+.highlight {
+  background: var(--primary);
+  color: var(--white);
+  text-align: center;
+}
+
+.highlight h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.values,
+.approach,
+.requirements,
+.form-section {
+  background: var(--background);
+}
+
+/* ADMISSIONS */
+
+.requirements ul,
+.approach-content ul {
+  padding-left: 22px;
+  margin-top: 15px;
+}
+
+.note {
+  margin-top: 20px;
+  background: #fff7df;
+  padding: 18px;
+  border-left: 4px solid var(--gold);
+  border-radius: 5px;
+}
+
+/* GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 9px;
+  background: var(--light);
+  box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  transition: transform .3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.caption {
+  padding: 15px;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+/* CONTACT FORM */
+
+form {
+  max-width: 650px;
+  margin: 25px auto 0;
+}
+
+label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5ce;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--dark);
+  color: var(--white);
+  text-align: center;
+  padding: 28px 7%;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    min-height: 420px;
+  }
+
+  .banner h1 {
+    font-size: 32px;
+  }
+}
