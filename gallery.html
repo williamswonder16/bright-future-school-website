@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Bright Future International School</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #26352e;
+    }
+
+    header {
+      background: #075b42;
+      color: white;
+      padding: 20px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .banner {
+      background: linear-gradient(rgba(0,55,38,.85), rgba(0,55,38,.85)),
+      url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1500&q=85") center/cover;
+      color: white;
+      text-align: center;
+      padding: 85px 7%;
+    }
+
+    .banner h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    section {
+      padding: 60px 7%;
+    }
+
+    .heading {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .heading h2 {
+      color: #075b42;
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 9px;
+      background: #f1f7f3;
+      box-shadow: 0 3px 12px rgba(0,0,0,.08);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+      transition: transform .3s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+
+    .caption {
+      padding: 15px;
+      font-weight: bold;
+      color: #075b42;
+    }
+
+    footer {
+      background: #12372b;
+      color: white;
+      text-align: center;
+      padding: 28px 7%;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .banner h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">BRIGHT FUTURE</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admissions.html">Admissions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <h1>Our Gallery</h1>
+    <p>A glimpse into the world of learning and discovery.</p>
+  </section>
+
+  <section>
+    <div class="heading">
+      <h2>Moments at Bright Future</h2>
+      <p>Celebrating learning, creativity and student life.</p>
+    </div>
+
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=85" alt="Students learning in a classroom">
+        <div class="caption">Classroom Learning</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=85" alt="Children enjoying an activity">
+        <div class="caption">Student Activities</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=700&q=85" alt="Students studying together">
+        <div class="caption">Teamwork</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=700&q=85" alt="Students in a learning environment">
+        <div class="caption">Learning Environment</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1472162314594-eca3c3d90c4d?auto=format&fit=crop&w=700&q=85" alt="Children participating in an activity">
+        <div class="caption">Creative Development</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=85" alt="Students celebrating">
+        <div class="caption">Celebrating Achievement</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Bright Future International School. School project demonstration.</p>
+    <p>Inspiring Minds, Building Brighter Futures.</p>
+  </footer>
+
+</body>
+</html>
